@@ -16,7 +16,7 @@ Studied best practicies regarding password managers, home Wi-Fi setup and [more]
 
 - Cisco Networking Academy
 
-Currently I am following the Junior Cybersecurity Analyst Career Path from Cisco Networking Academy. I brush up on my knowledge in Network Security.
+I completed the Junior Cybersecurity Analyst Career Path from Cisco Networking Academy. It helped me revise my academic knowledge in Network Security, as well as expand it in preparation for certification.
 
 <div style="text-align: center;">
 
@@ -28,5 +28,16 @@ Currently I am following the Junior Cybersecurity Analyst Career Path from Cisco
   
   <div data-iframe-width="262" data-iframe-height="270" data-share-badge-id="d1a50837-d25d-498d-bdc1-afb882255272" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 
+  <div data-iframe-width="262" data-iframe-height="270" data-share-badge-id="1ea83009-dba2-48f2-a0d9-17a34b161378" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
+  <div data-iframe-width="262" data-iframe-height="270" data-share-badge-id="dc2cd2f0-2b45-4a65-b832-d78025547563" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+  
+  <!--
+  <div data-iframe-width="262" data-iframe-height="270" data-share-badge-id="663c3f1b-6678-49dc-8a35-4017a93a68ec" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+  -->
+
 </div>
 <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
+<iframe src="{{ '/resources/certificates/JuniorCybersecurityAnalystPath.pdf' | relative_url }}" style="width: 100%; aspect-ratio: 1.41 / 1;">
+</iframe>
